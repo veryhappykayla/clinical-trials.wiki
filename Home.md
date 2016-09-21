@@ -1,4 +1,9 @@
+See
+https://github.com/veryhappykayla/clinical-trials/tree/master/documents for various specs etc. documentation
+
 # Data Sources
+
+(All/most data pre-downloaded by @jondyne or @veryhappykayla -- ask them before downloading anything big in case it's available.)
 
 * *ClinicalTrials.gov*
 https://clinicaltrials.gov/ct2/resources/download
